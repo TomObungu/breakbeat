@@ -78,7 +78,7 @@ cmake_install.cmake
 scores
 charts
 docs
-/include/SDL2-2.30.5
-/include/freetype-2.13.3
+include/SDL2-2.30.5
+include/freetype-2.13.3
 
 
