@@ -4,6 +4,9 @@
 *.pdb
 *.ilk
 
+# Dynamic libraries
+*.dll
+
 # VScode
 .vscode
 
@@ -69,5 +72,13 @@ CMakeSettings.json
 # CMake
 CMakeCache.txt
 CMakeFiles/
-cmake_install.cmake#
+cmake_install.cmake
+
+# Directories 
+scores
+charts
+docs
+/include/SDL2-2.30.5
+/include/freetype-2.13.3
+
 
