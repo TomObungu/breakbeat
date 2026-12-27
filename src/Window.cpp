@@ -33,7 +33,8 @@ Window::Window() :
     mLastWindowedWidth { ::MinWindowWidth },
 	mIsFullscreen { false },
     mResizeMode { false },
-    mFirstTimeWindowed { true }
+    mFirstTimeWindowed { true },
+    mWindowClosedBoolean{ false }
 {
 }
 

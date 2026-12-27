@@ -1,8 +1,17 @@
 # Binaries
 *.exe
-*.dll
 *.pdb
 *.ilk
+*.idb
+
+# CMake build output
+out/
+build/
+cmake-build-*/
+
+# vcpkg installed packages (manifest-mode build tree)
+vcpkg_installed/
+/tools/vcpkg/
 
 # Dynamic libraries
 *.dll
@@ -43,6 +52,15 @@ Debug
 # Visual studio database debug
 *.pdb
 
+# Visual studio intermediate files
+*.obj
+*.json
+*.cc
+*.log
+*.command
+*.FileListAbsolute.txt
+*.recipe
+
 # Visual studio code analysis
 *.lastcodeanalysissucceeded
 
@@ -80,5 +98,11 @@ charts
 docs
 include/SDL2-2.30.5
 include/freetype-2.13.3
+breakbeat.tlog
+breakbeat_MD.tlog
+vcpkg_installed/
+tools
+microsoft
+.vs
 
 

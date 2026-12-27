@@ -1,0 +1,7 @@
+Scroll speed : 5
+Receptor size : 0
+Scroll direction : 
+Left keybind : 
+Down keybind : 
+Up keybind : 
+Right keybind : 
